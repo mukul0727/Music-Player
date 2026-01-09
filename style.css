@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+
+body {
+    background-color: blanchedalmond;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    font-family: "Ubuntu", sans-serif;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 60px;
+    background-color: black;
+    color: white;
+
+}
+
+nav ul li {
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.logo img {
+    width: 35px;
+    padding: 0 12px;
+}
+
+.container {
+    position: relative;
+    min-height: 40vh;
+    max-height: 68.5vh;
+    background-color: black;
+    color: blanchedalmond;
+    font-family: "Ubuntu", sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 22px auto;
+    padding: 35px;
+    width: 70%;
+    border-radius: 12px;
+    background: url('bg.jpg') center center no-repeat;
+    background-size: cover;
+}
+
+.tagline{
+    width: 50%;
+    margin-bottom: 10px;
+}
+.songslist {
+    overflow-y: auto;
+    scrollbar-width: none;
+    width: 40%;
+}
+
+.listitems {
+    min-height: 46px;
+    padding: 8px 6px;
+    margin: 6px 4px;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: blanchedalmond;
+    width: calc(100% - 16px);
+    box-sizing: border-box;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+
+.listitems:hover {
+    background-color: rgba(0, 0, 0, 0.65);
+    /* transform: translateY(-1px); */
+    transform: scale(1.02);
+    transition: all 0.2s ease;
+}
+
+.listitems img {
+    height: 38px;
+    border-radius: 50%;
+    margin: 0 6px;
+}
+
+.timespan {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: 2px;
+}
+
+.playitems i {
+    cursor: pointer;
+}
+
+.gif {
+    position: absolute;
+    right: 6%;
+    margin-top: 12px;
+    pointer-events: none; /* optional: avoids blocking clicks */
+}
+
+.gif img {
+    width: 110px;
+    height: auto;
+    /* opacity: 0.85; */
+    opacity: 0;
+    transition: opacity 0.4s ease-in
+}
+
+.songname{
+    position: absolute;
+    left: 6%;
+    margin-top: 12px;
+    font-family: "Ubuntu", sans-serif;
+    pointer-events: none;
+}
+
+.bottom {
+    position: sticky;
+    bottom: 0;
+    background-color: black;
+    color: blanchedalmond;
+    height: 85px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons {
+    margin-top: 8px;
+}
+
+.icons i {
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+#progressbar {
+    width: 90vw;
+    cursor: pointer;
+}
+
+
+
+
